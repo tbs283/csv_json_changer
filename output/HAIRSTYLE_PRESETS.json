@@ -12,11 +12,15 @@
     "characterOnly": ""
   },
   "ボブヘア": {
-    "prompt": "bob hair",
+    "prompt": "bob hair,no tied hair",
+    "characterOnly": ""
+  },
+  "ストレートヘア": {
+    "prompt": "no tied hair",
     "characterOnly": ""
   },
   "ロングヘア": {
-    "prompt": "long hair",
+    "prompt": "long hair,no tied hair",
     "characterOnly": ""
   },
   "ポニーテール": {
