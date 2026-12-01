@@ -3144,6 +3144,15 @@
         "defaultHairStyle": "ロシデレ/君嶋綾乃",
         "title": "tokidoki bosotto roshia-go de dereru tonari no alya-san"
     },
+    "氷菓/千反田える": {
+        "prompt": "chitanda eru (anime), hyouka,",
+        "tag": [
+            "氷菓"
+        ],
+        "defaultClothes": "氷菓/千反田える",
+        "defaultHairStyle": "氷菓/千反田える",
+        "title": "hyouka"
+    },
     "中二病でも恋がしたい/小鳥遊六花": {
         "prompt": "takanashi rikka (anime), chuunibyou demo koi ga shitai!,",
         "tag": [
@@ -4828,6 +4837,15 @@
         "defaultClothes": "",
         "defaultHairStyle": "",
         "title": "kaguya-sama wa kokurasetai ~tensai-tachi no renai zunousen~"
+    },
+    "野崎くん/佐倉千代": {
+        "prompt": "sakura chiyo (anime), gekkan shoujo nozaki-kun,",
+        "tag": [
+            ""
+        ],
+        "defaultClothes": "野崎くん/佐倉千代",
+        "defaultHairStyle": "野崎くん/佐倉千代",
+        "title": "gekkan shoujo nozaki-kun"
     },
     "ラブライブ!/高坂穂乃果": {
         "prompt": "kosaka honoka, love live!,",
