@@ -5486,6 +5486,87 @@
         "defaultHairStyle": "ガールフレンド(仮)/村上文緒",
         "title": "girlfriend (kari)"
     },
+    "アイドルマスター シンデレラガールズ/島村卯月": {
+        "prompt": "shimamura uzuki (anime), idolmaster cinderella girls, ",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/渋谷凛": {
+        "prompt": "shibuya rin (anime), idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/城ヶ崎莉嘉": {
+        "prompt": "jougasaki rika (anime),  idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/城ヶ崎美嘉": {
+        "prompt": "jougasaki mika (anime),  idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/十時愛梨": {
+        "prompt": "totoki airi, idolmaster cinderella girls, ",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/高垣楓": {
+        "prompt": "takagaki kaede, idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/橘ありす": {
+        "prompt": "tachibana arisu (anime),  idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シンデレラガールズ/鷺沢文香": {
+        "prompt": "sagisawa fumika, idolmaster cinderella girls,",
+        "tag": [
+            "アイドルマスター シンデレラガールズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "アイドルマスター シャイニーカラーズ/風野灯織": {
+        "prompt": "kazano hiori, idolmaster shiny colors, ",
+        "tag": [
+            "アイドルマスター シャイニーカラーズ"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
     "/": {
         "prompt": "",
         "tag": [
