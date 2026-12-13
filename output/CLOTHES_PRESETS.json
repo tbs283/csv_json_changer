@@ -41,13 +41,13 @@
   "サンタコス": {
     "girlBaseClothes": "santa costume with white edge",
     "girlHead": "santa cap",
-    "girlOuter": "cape",
-    "girlTop": "tube top",
+    "girlOuter": "red cape woth green ribbon",
+    "girlTop": "red tube top",
     "girlBottom": "red skirt,red thigh-high socks",
     "girlUnder": "",
     "panties": "white panties",
     "bra": "",
-    "clothesTopStatus": "11",
+    "clothesTopStatus": "13",
     "clothesBottomStatus": "0",
     "characterOnly": ""
   },
