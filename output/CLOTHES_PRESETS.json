@@ -51,6 +51,19 @@
     "clothesBottomStatus": "0",
     "characterOnly": ""
   },
+  "トナカイコス": {
+    "girlBaseClothes": "reindeer costume with white edge",
+    "girlHead": "antler headband",
+    "girlOuter": "brown cape woth green ribbon,brown long groves",
+    "girlTop": "brown tube top",
+    "girlBottom": "brown skirt,brown thigh-high socks",
+    "girlUnder": "",
+    "panties": "white panties",
+    "bra": "",
+    "clothesTopStatus": "13",
+    "clothesBottomStatus": "0",
+    "characterOnly": ""
+  },
   "ニーハイソックス": {
     "girlBaseClothes": "completely nude",
     "girlHead": "",
