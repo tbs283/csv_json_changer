@@ -1873,7 +1873,7 @@
   },
   "ごちうさ_メグ_ラビットハウス": {
     "girlBaseClothes": "waitress",
-    "girlHead": "cherry blossom hair ornament",
+    "girlHead": "low twintails,",
     "girlOuter": "",
     "girlTop": "red ribbon tie,red vest,white shirt,",
     "girlBottom": "black skirt,",
@@ -1886,7 +1886,7 @@
   },
   "ごちうさ_マヤ_ラビットハウス": {
     "girlBaseClothes": "waitress",
-    "girlHead": "low twintails,",
+    "girlHead": "",
     "girlOuter": "",
     "girlTop": "blue ribbon tie,light blue vest,white shirt,",
     "girlBottom": "black skirt,",
