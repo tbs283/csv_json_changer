@@ -1377,6 +1377,19 @@
     "clothesBottomStatus": "0",
     "characterOnly": "\"けいおん！/秋山澪\""
   },
+  "かぐや様/かぐや": {
+    "girlBaseClothes": "school uniform,black one-piece dress",
+    "girlHead": "",
+    "girlOuter": "",
+    "girlTop": "red ribbon tie",
+    "girlBottom": "",
+    "girlUnder": "black socks",
+    "panties": "white panties",
+    "bra": "white bra",
+    "clothesTopStatus": "0",
+    "clothesBottomStatus": "0",
+    "characterOnly": "\"かぐや様/かぐや\""
+  },
   "かぐや様/藤原千花": {
     "girlBaseClothes": "school uniform,black one-piece dress",
     "girlHead": "",
