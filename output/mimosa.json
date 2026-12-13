@@ -12449,7 +12449,7 @@
           "girlAction_c3": "",
           "girlExpression": "",
           "clothesTopStatus": "",
-          "clothesBottomStatus": "",
+          "clothesBottomStatus": "skirt lift",
           "girlTop": "",
           "girlBottom": "",
           "girlUnder": ""
@@ -13899,7 +13899,7 @@
         },
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "59",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -13936,7 +13936,7 @@
         },
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "59",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -13973,7 +13973,7 @@
         },
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "59",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -14306,7 +14306,7 @@
         },
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "123",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -14343,7 +14343,7 @@
         },
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "123",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -14380,7 +14380,7 @@
         },
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "123",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -14417,7 +14417,7 @@
         },
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "123",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
@@ -15046,7 +15046,7 @@
         },
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "59",
+        "clothesFlg": "63",
         "seed_id": ""
       },
       {
