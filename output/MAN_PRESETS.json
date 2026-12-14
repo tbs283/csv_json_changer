@@ -35,10 +35,10 @@
     "腕": "businessman's hands,black business suit"
   },
   "サンタクロース": {
-    "全身": "santa claus with red clothes,fat man with white hair,faceless man,simple man",
-    "胴体": "santa claus with red clothes, fat man,cropped man's head out of frame",
-    "上半身": "santa claus with red clothes, fat man",
-    "下半身": "santa claus with red clothes, fat man,man's lower body",
-    "腕": "santa claus with red clothes, fat man, man's hands"
+    "全身": "santa claus,man with red clothes,fat man with white hair,faceless man,simple man",
+    "胴体": "santa claus,man with red clothes, fat man,cropped man's head out of frame",
+    "上半身": "santa claus,man with red tops, fat man",
+    "下半身": "santa claus,man with red pants, fat man,man's lower body",
+    "腕": "santa claus,man with red tops, fat man, man's hands"
   }
 }
