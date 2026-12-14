@@ -6736,6 +6736,43 @@
         "seed_id": "104"
       },
       {
+        "title": "騎乗位(正面挿入直前)",
+        "group": "騎乗位",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "股間",
+          "pov": "1",
+          "play": "1 girl, cowgirl position,floating hair",
+          "girlLooking": "100",
+          "girlAction": "tip toes,hands on the chest",
+          "male": "上半身",
+          "male_action": "lying on the ${変数仰向け},imminent penetration,penis touching pussy",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "63",
+        "seed_id": "128"
+      },
+      {
         "title": "騎乗位(手つなぎ/正面)",
         "group": "騎乗位",
         "base": {
