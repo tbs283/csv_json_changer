@@ -521,7 +521,7 @@
       },
       {
         "title": "ブラ露出/上半身",
-        "group": "ソロ",
+        "group": "露出",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -554,11 +554,11 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "",
         "clothesFlg": "15",
-        "seed_id": "371"
+        "seed_id": ""
       },
       {
         "title": "乳首露出/上半身",
-        "group": "ソロ",
+        "group": "露出",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -591,11 +591,48 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "",
         "clothesFlg": "15",
-        "seed_id": "371"
+        "seed_id": ""
       },
       {
-        "title": "パンツ露出",
-        "group": "ソロ",
+        "title": "スカートめくり",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "パンツ",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,lift up own skirt,grabbing skirt",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "55",
+        "seed_id": ""
+      },
+      {
+        "title": "乳出しスカートめくり",
+        "group": "露出",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -628,7 +665,303 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "",
         "clothesFlg": "63",
-        "seed_id": "371"
+        "seed_id": ""
+      },
+      {
+        "title": "ブラ露出/上半身(膝立ち)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "opening own tops,grabbing tops,kneeling on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "95",
+        "seed_id": ""
+      },
+      {
+        "title": "乳首露出/上半身(膝立ち)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,opening own tops,grabbing tops,kneeling on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "95",
+        "seed_id": ""
+      },
+      {
+        "title": "スカートめくり(膝立ち)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "パンツ",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,lift up own skirt,grabbing skirt,kneeling on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "119",
+        "seed_id": ""
+      },
+      {
+        "title": "乳出しスカートめくり(膝立ち)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "パンツ",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,lift up own skirt,grabbing skirt,kneeling on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "127",
+        "seed_id": ""
+      },
+      {
+        "title": "ブラ露出/上半身(女の子座り)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "opening own tops,grabbing tops,wariza on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "95",
+        "seed_id": ""
+      },
+      {
+        "title": "乳首露出/上半身(女の子座り)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,opening own tops,grabbing tops,wariza on the ${変数痴漢座}]",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "95",
+        "seed_id": ""
+      },
+      {
+        "title": "スカートめくり(女の子座り)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "パンツ",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,lift up own skirt,grabbing skirt,wariza on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "119",
+        "seed_id": ""
+      },
+      {
+        "title": "乳出しスカートめくり(女の子座り)",
+        "group": "露出",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "パンツ",
+          "pov": "",
+          "play": "1 girl, solo",
+          "girlLooking": "",
+          "girlAction": "nipples,lift up own skirt,grabbing skirt,wariza on the ${変数痴漢座}",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "heavy breath,blush, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "",
+        "clothesFlg": "127",
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ",
@@ -665,7 +998,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(指を口の中)",
@@ -702,7 +1035,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ",
@@ -739,7 +1072,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(R-18)",
@@ -776,7 +1109,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(指を口の中)(R-18)",
@@ -813,7 +1146,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ(R-18)",
@@ -850,7 +1183,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "尻揉み(前から)",
@@ -887,7 +1220,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "55",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "尻揉み(背後から)",
@@ -924,7 +1257,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "55",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(前から)",
@@ -961,7 +1294,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(下から)",
@@ -998,7 +1331,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(内また)",
@@ -1035,7 +1368,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "手マン(M字)",
@@ -1109,7 +1442,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(指を口の中)",
@@ -1146,7 +1479,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ",
@@ -1183,7 +1516,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "7",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(R-18)",
@@ -1220,7 +1553,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "口をふさぐ(指を口の中)(R-18)",
@@ -1257,7 +1590,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ(R-18)",
@@ -1294,7 +1627,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "尻揉み(前から)",
@@ -1331,7 +1664,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "55",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(前から)",
@@ -1368,7 +1701,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(下から)",
@@ -1405,7 +1738,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "乳をもむ×手マン(内また)",
@@ -1442,7 +1775,229 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(M字/股間フォーカス)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "股間",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,sitting on the ${変数痴漢座},m legs",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(M字/全身)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,sitting on the ${変数痴漢座},m legs",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "127",
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(膝立ち/股間フォーカス)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "股間",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,kneeling on the ${変数痴漢座}",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(膝立ち/全身)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,kneeling on the ${変数痴漢座}",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "127",
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(女の子座り/股間フォーカス)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "股間",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,wariza on the ${変数痴漢座}",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "手マン(女の子座り/全身)",
+        "group": "痴漢(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl, molestation,sitting between the man,fingering",
+          "girlLooking": "100",
+          "girlAction": "facing viewer,wariza on the ${変数痴漢座}",
+          "male": "全身",
+          "male_action": "grabbing girl's breast,reach-around,fingering",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,wince, crying,sad,tear,embarrassed,surprised",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "127",
+        "seed_id": ""
       },
       {
         "title": "キス(対面)",
@@ -1479,7 +2034,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "キス",
@@ -1516,7 +2071,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "キス(逃走)",
@@ -1553,7 +2108,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ",
@@ -1590,7 +2145,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(片足上げ)",
@@ -1627,7 +2182,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(寝転がり)",
@@ -1664,7 +2219,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(M字)",
@@ -1701,7 +2256,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(まんぐり)",
@@ -1738,7 +2293,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(四つん這い)",
@@ -1775,7 +2330,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "クンニ(尻上げ)",
@@ -1812,7 +2367,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "くぱあ",
@@ -1849,7 +2404,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "くぱあ(M字)",
@@ -1886,7 +2441,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "くぱあ(まんぐり)",
@@ -1923,7 +2478,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "くぱあ(四つん這い)",
@@ -1960,7 +2515,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "くぱあ(尻上げ)",
@@ -1997,7 +2552,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "見せ槍(顔をそらす)",
@@ -3329,7 +3884,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "40"
+        "seed_id": ""
       },
       {
         "title": "またがった状態でのパイズリ(顔射)",
@@ -3366,7 +3921,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "41"
+        "seed_id": ""
       },
       {
         "title": "またがった状態でのフェラ",
@@ -3403,7 +3958,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "42"
+        "seed_id": ""
       },
       {
         "title": "またがった状態でのフェラ(射精)",
@@ -3440,7 +3995,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "42"
+        "seed_id": ""
       },
       {
         "title": "またがった状態でのパイズリ事後",
@@ -3477,7 +4032,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "41"
+        "seed_id": ""
       },
       {
         "title": "仰向け(フェラ)",
@@ -3514,7 +4069,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "465"
+        "seed_id": ""
       },
       {
         "title": "仰向け(喉奥までのフェラ)",
@@ -3551,7 +4106,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "465"
+        "seed_id": ""
       },
       {
         "title": "うつ伏せ(フェラ/横)",
@@ -3588,7 +4143,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "468"
+        "seed_id": ""
       },
       {
         "title": "うつ伏せ(喉奥までのフェラ/横)",
@@ -3625,7 +4180,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "469"
+        "seed_id": ""
       },
       {
         "title": "うつ伏せ(フェラ/後ろ)",
@@ -3662,7 +4217,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "469"
+        "seed_id": ""
       },
       {
         "title": "仰向け(フェラ後)",
@@ -3699,7 +4254,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "465"
+        "seed_id": ""
       },
       {
         "title": "仰向け(フェラ後/口抑え)",
@@ -3736,7 +4291,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "465"
+        "seed_id": ""
       },
       {
         "title": "うつ伏せ(フェラ後)",
@@ -3773,7 +4328,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "465"
+        "seed_id": ""
       },
       {
         "title": "フェラ(見せつけ)",
@@ -3810,7 +4365,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "30"
+        "seed_id": ""
       },
       {
         "title": "フェラ(手コキ)",
@@ -3847,7 +4402,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "31"
+        "seed_id": ""
       },
       {
         "title": "フェラ(前)",
@@ -3884,7 +4439,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "32"
+        "seed_id": ""
       },
       {
         "title": "フェラ(玉舐め/前/上目遣い)",
@@ -3921,7 +4476,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "322"
+        "seed_id": ""
       },
       {
         "title": "フェラ(上)",
@@ -3958,7 +4513,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "33"
+        "seed_id": ""
       },
       {
         "title": "フェラ(玉舐め/上/上目遣い)",
@@ -3995,7 +4550,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "323"
+        "seed_id": ""
       },
       {
         "title": "四つん這いフェラ",
@@ -4032,7 +4587,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "3",
         "clothesFlg": "63",
-        "seed_id": "173"
+        "seed_id": ""
       },
       {
         "title": "四つん這いフェラ",
@@ -4069,7 +4624,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "174"
+        "seed_id": ""
       },
       {
         "title": "四つん這いフェラ(後ろから)",
@@ -4106,7 +4661,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "175"
+        "seed_id": ""
       },
       {
         "title": "立バック(挿入待機/後ろ)",
@@ -4957,7 +5512,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "80"
+        "seed_id": ""
       },
       {
         "title": "バック(尻上げ/正面/斜め)",
@@ -4994,7 +5549,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "81"
+        "seed_id": ""
       },
       {
         "title": "バック(尻上げ/横)",
@@ -5031,7 +5586,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "82"
+        "seed_id": ""
       },
       {
         "title": "バック(尻上げ/上から)",
@@ -5068,7 +5623,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "83"
+        "seed_id": ""
       },
       {
         "title": "バック(尻上げ/後ろ)",
@@ -5105,7 +5660,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "267"
+        "seed_id": ""
       },
       {
         "title": "バック(腕掴み)",
@@ -5290,7 +5845,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "85"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/横)",
@@ -5327,7 +5882,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "84"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/下)",
@@ -5364,7 +5919,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "85"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/真下)",
@@ -5401,7 +5956,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "85"
+        "seed_id": ""
       },
       {
         "title": "バック(横から/振り向き)",
@@ -5438,7 +5993,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "270"
+        "seed_id": ""
       },
       {
         "title": "バック(横から/振り向き/足上げ)",
@@ -5475,7 +6030,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "271"
+        "seed_id": ""
       },
       {
         "title": "寝バック(正面)",
@@ -5512,7 +6067,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "86"
+        "seed_id": ""
       },
       {
         "title": "寝バック(上から)",
@@ -5549,7 +6104,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "86"
+        "seed_id": ""
       },
       {
         "title": "寝バック",
@@ -5586,7 +6141,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "87"
+        "seed_id": ""
       },
       {
         "title": "寝バック",
@@ -5623,7 +6178,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "88"
+        "seed_id": ""
       },
       {
         "title": "寝バック(横)",
@@ -5660,7 +6215,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "89"
+        "seed_id": ""
       },
       {
         "title": "仰向け(挿入乳揉み)",
@@ -5697,7 +6252,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "472"
+        "seed_id": ""
       },
       {
         "title": "腕で支えての正常位(セックス直前)",
@@ -5882,7 +6437,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "90"
+        "seed_id": ""
       },
       {
         "title": "正常位(腕掴み)",
@@ -5919,7 +6474,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(太腿)",
@@ -5956,7 +6511,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(太腿/横)",
@@ -5993,7 +6548,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(腰)",
@@ -6030,7 +6585,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(腰/横)",
@@ -6067,7 +6622,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(乳揉み)",
@@ -6104,7 +6659,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(乳揉み/上半身)",
@@ -6141,7 +6696,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "正常位(口抑え)",
@@ -6178,7 +6733,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "96"
+        "seed_id": ""
       },
       {
         "title": "正常位(口抑え/横)",
@@ -6215,7 +6770,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "97"
+        "seed_id": ""
       },
       {
         "title": "足を閉じた正常位",
@@ -6252,7 +6807,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "99"
+        "seed_id": ""
       },
       {
         "title": "正常位(キス)",
@@ -6289,7 +6844,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "15",
-        "seed_id": "98"
+        "seed_id": ""
       },
       {
         "title": "種付けプレス",
@@ -6474,7 +7029,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "膝立ち状態の側位(正面)",
@@ -6511,7 +7066,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "膝立ち状態の側位(開脚/横)",
@@ -6548,7 +7103,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "105"
+        "seed_id": ""
       },
       {
         "title": "膝立ち状態の側位(開脚)",
@@ -6585,7 +7140,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "105"
+        "seed_id": ""
       },
       {
         "title": "添い寝状態の側位",
@@ -6622,7 +7177,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "添い寝状態の側位(開脚)",
@@ -6659,7 +7214,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "添い寝状態の側位(乳揉み)",
@@ -6696,7 +7251,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "添い寝状態の側位(ハグ)",
@@ -6733,7 +7288,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "104"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(正面挿入直前)",
@@ -6770,7 +7325,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(手つなぎ/正面)",
@@ -6807,7 +7362,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "109"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(手つなぎ/横)",
@@ -6844,7 +7399,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "109"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(正面)",
@@ -6881,7 +7436,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(横)",
@@ -6918,7 +7473,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(前かがみ/正面)",
@@ -6955,7 +7510,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(前かがみ/横)",
@@ -6992,7 +7547,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(反り/正面)",
@@ -7029,7 +7584,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(反り/横)",
@@ -7066,7 +7621,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(M字/正面)",
@@ -7103,7 +7658,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(M字/横)",
@@ -7140,7 +7695,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(前かがみ/正面)(M字)",
@@ -7177,7 +7732,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(前かがみ/横)(M字)",
@@ -7214,7 +7769,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(反り/正面)(M字)",
@@ -7251,7 +7806,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(反り/横)(M字)",
@@ -7288,7 +7843,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(後ろ)",
@@ -7325,7 +7880,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(横)",
@@ -7362,7 +7917,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(後ろ)(M字)",
@@ -7399,7 +7954,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "騎乗位(横)(M字)",
@@ -7436,7 +7991,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "112"
+        "seed_id": ""
       },
       {
         "title": "背面騎乗位(後ろ/尻掴み)",
@@ -7472,8 +8027,8 @@
         },
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "59",
-        "seed_id": "112"
+        "clothesFlg": "63",
+        "seed_id": ""
       },
       {
         "title": "背面騎乗位(横/尻掴み)",
@@ -7509,8 +8064,8 @@
         },
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
-        "clothesFlg": "59",
-        "seed_id": "112"
+        "clothesFlg": "63",
+        "seed_id": ""
       },
       {
         "title": "背面騎乗位(M字、寝転がり)",
@@ -7547,7 +8102,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "対面座位(上半身)",
@@ -7584,7 +8139,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "対面座位(上半身/キス)",
@@ -7621,7 +8176,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "対面座位",
@@ -7658,7 +8213,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "対面座位(キス)",
@@ -7695,7 +8250,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "対面座位(反り)",
@@ -7732,7 +8287,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "116"
+        "seed_id": ""
       },
       {
         "title": "対面座位(ハグ)",
@@ -7769,7 +8324,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "116"
+        "seed_id": ""
       },
       {
         "title": "対面座位(後ろ)",
@@ -7806,7 +8361,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "117"
+        "seed_id": ""
       },
       {
         "title": "対面座位",
@@ -7843,7 +8398,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "118"
+        "seed_id": ""
       },
       {
         "title": "背面座位",
@@ -7880,7 +8435,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面座位(上)",
@@ -7917,7 +8472,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面座位(乳揉み)",
@@ -7954,7 +8509,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "足を閉じた背面座位",
@@ -7991,7 +8546,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "足を閉じた背面座位(乳揉み)",
@@ -8028,7 +8583,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "前かがみ背面座位(腕)",
@@ -8065,7 +8620,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "前かがみ背面座位(腰)",
@@ -8102,7 +8657,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面座位(キス)",
@@ -8139,7 +8694,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面座位(事後)",
@@ -8176,7 +8731,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面駅弁(M字)",
@@ -8213,7 +8768,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "128"
+        "seed_id": ""
       },
       {
         "title": "背面駅弁(V字)",
@@ -8250,7 +8805,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "129"
+        "seed_id": ""
       },
       {
         "title": "羽交い絞めセックス",
@@ -8287,7 +8842,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "130"
+        "seed_id": ""
       },
       {
         "title": "駅弁事後",
@@ -8324,7 +8879,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "132"
+        "seed_id": ""
       },
       {
         "title": "事後(M字開脚)",
@@ -8361,7 +8916,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "133"
+        "seed_id": ""
       },
       {
         "title": "事後(M字開脚,くぱあ)",
@@ -8398,7 +8953,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "134"
+        "seed_id": ""
       },
       {
         "title": "側位事後",
@@ -8435,7 +8990,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "139"
+        "seed_id": ""
       },
       {
         "title": "バック事後",
@@ -8472,7 +9027,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "134"
+        "seed_id": ""
       },
       {
         "title": "女の子座り事後(後ろ)",
@@ -8509,7 +9064,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "136"
+        "seed_id": ""
       },
       {
         "title": "女の子座り事後",
@@ -8546,7 +9101,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "137"
+        "seed_id": ""
       },
       {
         "title": "仰向け事後",
@@ -8583,7 +9138,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "138"
+        "seed_id": ""
       },
       {
         "title": "仰向け事後(M字)",
@@ -8620,7 +9175,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "139"
+        "seed_id": ""
       },
       {
         "title": "仰向け事後(くぱあ)",
@@ -8657,7 +9212,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "63",
-        "seed_id": "139"
+        "seed_id": ""
       },
       {
         "title": "仰向け事後(顔隠し)",
@@ -9373,7 +9928,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
         "clothesFlg": "15",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "パイズリ(上)",
@@ -9817,7 +10372,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "乱交/串刺し(横)",
@@ -10335,7 +10890,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/後ろ)",
@@ -10372,7 +10927,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/横)",
@@ -10409,7 +10964,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "バック(通常/下)",
@@ -10446,7 +11001,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "バック(横から/振り向き)",
@@ -10483,7 +11038,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "バック(横から/振り向き/足上げ)",
@@ -10520,7 +11075,7 @@
         "上下フラグ": "",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "63",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "寝バック(正面)",
@@ -10557,7 +11112,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "寝バック(上から)",
@@ -10594,7 +11149,7 @@
         "上下フラグ": "1",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "寝バック",
@@ -10631,7 +11186,7 @@
         "上下フラグ": "3",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "寝バック",
@@ -10668,7 +11223,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "寝バック(横)",
@@ -10705,7 +11260,7 @@
         "上下フラグ": "2",
         "キャラヘッダフラグ": "1",
         "clothesFlg": "127",
-        "seed_id": "skirt lift"
+        "seed_id": ""
       },
       {
         "title": "乱交/正常位(腕抑え/挿入直前)",
@@ -11977,7 +12532,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "facing viewer, leaning back,m legs,dripping semen,sitting on the ${変数仰向け}",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12014,7 +12569,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "facing viewer, leaning back,m legs,dripping semen,sitting on the ${変数仰向け},spread own pussy",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12051,7 +12606,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "lying on side on the ${変数仰向け}",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12088,7 +12643,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "top-down bottom-up,breast press, facing back, leaning forward,all fours,dripping semen,grabbing ${変数バック}",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12125,7 +12680,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "wariza,ass focus, Squinting, facing back, dripping semen",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12162,7 +12717,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "wariza,face focus, squinting, dripping semen",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12199,7 +12754,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "lying on back on the ${変数仰向け}",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12236,7 +12791,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "facial,bukkake,  lying on back on the ${変数仰向け}, m legs",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12273,7 +12828,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "lying on back on the ${変数仰向け},spread own pussy",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12310,7 +12865,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "lying on back on the ${変数仰向け},throwing up hands,hidden own eye by both hands",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
@@ -12347,7 +12902,7 @@
           "play": "1 girl,3men around the girl,gangbang,  solo,after sex,",
           "girlLooking": "100",
           "girlAction": "lying on back on the ${変数仰向け},throwing up hands,hidden own eye by both arms",
-          "male": "胴体",
+          "male": "",
           "male_action": "",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
