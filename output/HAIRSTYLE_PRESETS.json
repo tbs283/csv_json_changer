@@ -179,6 +179,22 @@
     "prompt": "red hair ribbon",
     "characterOnly": "\"野崎くん/佐倉千代\""
   },
+  "ごちうさ/ココア": {
+    "prompt": "cherry blossom hair ornament",
+    "characterOnly": "\"ごちうさ/ココア\""
+  },
+  "ごちうさ/リゼ": {
+    "prompt": "twintails",
+    "characterOnly": "\"ごちうさ/リゼ\""
+  },
+  "ごちうさ/千夜": {
+    "prompt": "white flower hair ornament",
+    "characterOnly": "\"ごちうさ/千夜\""
+  },
+  "ごちうさ/シャロ": {
+    "prompt": "black hair ribbon,",
+    "characterOnly": "\"ごちうさ/シャロ\""
+  },
   "セレナロング": {
     "prompt": "pink hat,black tops,long hair",
     "characterOnly": "\"ポケモン/セレナ\""
