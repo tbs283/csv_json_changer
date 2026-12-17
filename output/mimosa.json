@@ -12942,7 +12942,7 @@
     "items": [
       {
         "title": "抱き合う(上半身)",
-        "group": "lily",
+        "group": "ハグ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -12979,7 +12979,7 @@
       },
       {
         "title": "抱き合う",
-        "group": "lily",
+        "group": "ハグ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13015,8 +13015,45 @@
         "seed_id": ""
       },
       {
+        "title": "抱き合う(座)",
+        "group": "ハグ",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前中斜",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl,2man",
+          "girlLooking": "1",
+          "girlAction": "wariza",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "two girls while hugging each other.,symmetrical docking",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "blush,embarrassed",
+          "girlAction_c2": "blush,embarrassed",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "23",
+        "seed_id": ""
+      },
+      {
         "title": "スカートめくり",
-        "group": "lily",
+        "group": "衣類",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13053,7 +13090,7 @@
       },
       {
         "title": "睨み(M字)",
-        "group": "lily",
+        "group": "衣類",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13090,7 +13127,7 @@
       },
       {
         "title": "睨み(衣服のたくし上げ)",
-        "group": "lily",
+        "group": "衣類",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13126,8 +13163,119 @@
         "seed_id": ""
       },
       {
+        "title": "睨み(M字)",
+        "group": "2人",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "真正面",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl",
+          "girlLooking": "",
+          "girlAction": "looking at viewer, facing viewer, lying on back on the bed, m legs,on the bed,,grabbing legs",
+          "male": "",
+          "male_action": "",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "girls lying side by side",
+          "bgFlg": "2",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "blush,embarrassed",
+          "girlAction_c2": "blush,embarrassed",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "31",
+        "seed_id": ""
+      },
+      {
+        "title": "睨み(くぱあ)",
+        "group": "2人",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "真正面",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl",
+          "girlLooking": "",
+          "girlAction": "looking at viewer, facing viewer, lying on back on the bed, m legs,on the bed,spread pussy",
+          "male": "",
+          "male_action": "",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "girls lying side by side",
+          "bgFlg": "2",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "blush,embarrassed",
+          "girlAction_c2": "blush,embarrassed",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "31",
+        "seed_id": ""
+      },
+      {
+        "title": "睨み(女の子座り)",
+        "group": "2人",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "真正面",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl",
+          "girlLooking": "",
+          "girlAction": "\\",
+          "male": "",
+          "male_action": "",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "girls sitting side by side",
+          "bgFlg": "1",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "blush,embarrassed",
+          "girlAction_c2": "blush,embarrassed",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "31",
+        "seed_id": ""
+      },
+      {
         "title": "見せ槍(顔をそらす)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13164,7 +13312,7 @@
       },
       {
         "title": "見せ槍",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13201,7 +13349,7 @@
       },
       {
         "title": "手コキ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13238,7 +13386,7 @@
       },
       {
         "title": "舐め",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13275,7 +13423,7 @@
       },
       {
         "title": "パイズリ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13312,7 +13460,7 @@
       },
       {
         "title": "フェラ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13349,7 +13497,7 @@
       },
       {
         "title": "フェラ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13386,7 +13534,7 @@
       },
       {
         "title": "喉奥フェラ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13423,7 +13571,7 @@
       },
       {
         "title": "フェラ(射精)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13460,7 +13608,7 @@
       },
       {
         "title": "フェラ(射精)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13497,7 +13645,7 @@
       },
       {
         "title": "フェラ事後",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13534,7 +13682,7 @@
       },
       {
         "title": "またがった状態でのパイズリ",
-        "group": "lily",
+        "group": "またがり",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -13571,7 +13719,7 @@
       },
       {
         "title": "またがった状態でのパイズリ(顔射)",
-        "group": "lily",
+        "group": "またがり",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -13608,7 +13756,7 @@
       },
       {
         "title": "またがった状態でのフェラ",
-        "group": "lily",
+        "group": "またがり",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -13645,7 +13793,7 @@
       },
       {
         "title": "またがった状態でのフェラ(射精)",
-        "group": "lily",
+        "group": "またがり",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -13682,7 +13830,7 @@
       },
       {
         "title": "またがった状態でのパイズリ事後",
-        "group": "lily",
+        "group": "またがり",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -13719,7 +13867,7 @@
       },
       {
         "title": "フェラ(見せつけ)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13756,7 +13904,7 @@
       },
       {
         "title": "フェラ(手コキ)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13793,7 +13941,7 @@
       },
       {
         "title": "フェラ(前)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13830,7 +13978,7 @@
       },
       {
         "title": "フェラ(玉舐め/前/上目遣い)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13867,7 +14015,7 @@
       },
       {
         "title": "フェラ(上)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13904,7 +14052,7 @@
       },
       {
         "title": "フェラ(玉舐め/上/上目遣い)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13941,7 +14089,7 @@
       },
       {
         "title": "四つん這いフェラ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -13978,7 +14126,7 @@
       },
       {
         "title": "四つん這いフェラ",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -14015,7 +14163,7 @@
       },
       {
         "title": "四つん這いフェラ(後ろから)",
-        "group": "lily",
+        "group": "フェラ",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -14126,7 +14274,7 @@
       },
       {
         "title": "立バック(挿入待機/後ろ)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14163,7 +14311,7 @@
       },
       {
         "title": "立バック(挿入待機/正面)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14200,7 +14348,7 @@
       },
       {
         "title": "立バック(挿入/正面)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14237,7 +14385,7 @@
       },
       {
         "title": "立バック(乳揉み)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14274,7 +14422,7 @@
       },
       {
         "title": "立バック(ハグ)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14311,7 +14459,7 @@
       },
       {
         "title": "立バック(壁/後ろ)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14348,7 +14496,7 @@
       },
       {
         "title": "立バック(壁/後ろ/尻)",
-        "group": "lily",
+        "group": "立ちバック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14385,7 +14533,7 @@
       },
       {
         "title": "バック(尻上げ/正面)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14422,7 +14570,7 @@
       },
       {
         "title": "バック(腕掴み)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14459,7 +14607,7 @@
       },
       {
         "title": "バック(腕掴み,片手)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14496,7 +14644,7 @@
       },
       {
         "title": "バック(腕掴み/片手/後ろ)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14533,7 +14681,7 @@
       },
       {
         "title": "バック(腕掴み/片手/下)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14570,7 +14718,7 @@
       },
       {
         "title": "バック(尻上げ/正面/斜め)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14607,7 +14755,7 @@
       },
       {
         "title": "バック(尻上げ/横)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14644,7 +14792,7 @@
       },
       {
         "title": "バック(尻上げ/上から)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14681,7 +14829,7 @@
       },
       {
         "title": "バック(尻上げ/後ろ)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14718,7 +14866,7 @@
       },
       {
         "title": "バック(横から)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14755,7 +14903,7 @@
       },
       {
         "title": "バック(下から)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14792,7 +14940,7 @@
       },
       {
         "title": "バック(横から/振り向き)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14829,7 +14977,7 @@
       },
       {
         "title": "バック(横から/振り向き/足上げ)",
-        "group": "lily",
+        "group": "バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14866,7 +15014,7 @@
       },
       {
         "title": "寝バック",
-        "group": "lily",
+        "group": "寝バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14903,7 +15051,7 @@
       },
       {
         "title": "寝バック",
-        "group": "lily",
+        "group": "寝バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14940,7 +15088,7 @@
       },
       {
         "title": "寝バック",
-        "group": "lily",
+        "group": "寝バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -14977,7 +15125,7 @@
       },
       {
         "title": "寝バック(横)",
-        "group": "lily",
+        "group": "寝バック",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15014,7 +15162,7 @@
       },
       {
         "title": "正常位(挿入前)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15051,7 +15199,7 @@
       },
       {
         "title": "正常位(腕掴み)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15088,7 +15236,7 @@
       },
       {
         "title": "正常位(太腿)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15125,7 +15273,7 @@
       },
       {
         "title": "正常位(腰)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15162,7 +15310,7 @@
       },
       {
         "title": "正常位(乳揉み/上半身)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15199,7 +15347,7 @@
       },
       {
         "title": "正常位(口抑え)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15236,7 +15384,7 @@
       },
       {
         "title": "足を閉じた正常位",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15273,7 +15421,7 @@
       },
       {
         "title": "正常位(手つなぎ)",
-        "group": "lily",
+        "group": "正常位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15309,8 +15457,156 @@
         "seed_id": ""
       },
       {
+        "title": "種付けプレス",
+        "group": "種付けプレス",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "前上斜",
+          "focus": "",
+          "pov": "1",
+          "play": "2 girl,2men,mating press",
+          "girlLooking": "100",
+          "girlAction": "legs up,spread legs,lying on back on the ${変数仰向け},top-down bottom-up,throwing up own arms",
+          "male": "上半身",
+          "male_action": "grabbing girl's thigh, penis,holding up lower body,penetration",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "orgy,lying side by side,overlapping feet",
+          "bgFlg": "4",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c2": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "2",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "種付けプレス(上下反転)",
+        "group": "種付けプレス",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "upside down,dutch-angle,from above",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl,2men,mating press",
+          "girlLooking": "100",
+          "girlAction": "legs up,spread legs,lying on back on the ${変数仰向け},top-down bottom-up,throwing up own arms",
+          "male": "上半身",
+          "male_action": "grabbing girl's thigh, penis,holding up lower body,penetration",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "orgy,lying side by side,overlapping feet",
+          "bgFlg": "4",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c2": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "2",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "種付けプレス(上下反転低い視点)",
+        "group": "種付けプレス",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "upside down,dutch-angle,from above",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl,2men,mating press",
+          "girlLooking": "100",
+          "girlAction": "legs up,spread legs,lying on back on the ${変数仰向け},top-down bottom-up,throwing up own arms",
+          "male": "上半身",
+          "male_action": "grabbing girl's thigh penis,holding up lower body,penetration",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "orgy,lying side by side,overlapping feet",
+          "bgFlg": "4",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c2": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "2",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "種付けプレス(横)",
+        "group": "種付けプレス",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "横中斜",
+          "focus": "",
+          "pov": "",
+          "play": "2 girl,2men,mating press",
+          "girlLooking": "100",
+          "girlAction": "legs up,spread legs,lying on back on the ${変数仰向け},top-down bottom-up,throwing up own arms",
+          "male": "上半身",
+          "male_action": "grabbing girl's thigh penis,holding up lower body,penetration",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "orgy,lying side by side,overlapping feet",
+          "bgFlg": "4",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "2"
+        },
+        "charaVariable": {
+          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c2": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction_c3": "",
+          "girlExpression": "無し",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "2",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
         "title": "側位",
-        "group": "lily",
+        "group": "側位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15347,7 +15643,7 @@
       },
       {
         "title": "側位(開脚/横)",
-        "group": "lily",
+        "group": "側位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15384,7 +15680,7 @@
       },
       {
         "title": "側位(乳揉み)",
-        "group": "lily",
+        "group": "側位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15421,7 +15717,7 @@
       },
       {
         "title": "側位(開脚)",
-        "group": "lily",
+        "group": "側位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15458,7 +15754,7 @@
       },
       {
         "title": "騎乗位(手つなぎ)",
-        "group": "lily",
+        "group": "騎乗位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15495,7 +15791,7 @@
       },
       {
         "title": "騎乗位(前かがみ正面)",
-        "group": "lily",
+        "group": "騎乗位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15532,7 +15828,7 @@
       },
       {
         "title": "騎乗位(後ろ正面)",
-        "group": "lily",
+        "group": "騎乗位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15569,7 +15865,7 @@
       },
       {
         "title": "騎乗位(後ろ)",
-        "group": "lily",
+        "group": "騎乗位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15606,7 +15902,7 @@
       },
       {
         "title": "騎乗位(後ろ/尻掴み)",
-        "group": "lily",
+        "group": "騎乗位",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15643,7 +15939,7 @@
       },
       {
         "title": "背面駅弁(M字)",
-        "group": "lily",
+        "group": "背面駅弁",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15680,7 +15976,7 @@
       },
       {
         "title": "背面駅弁(V字)",
-        "group": "lily",
+        "group": "背面駅弁",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15717,7 +16013,7 @@
       },
       {
         "title": "羽交い絞めセックス",
-        "group": "lily",
+        "group": "背面駅弁",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15754,7 +16050,7 @@
       },
       {
         "title": "駅弁事後",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "1",
           "base": "",
@@ -15791,7 +16087,7 @@
       },
       {
         "title": "事後(M字開脚)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -15828,7 +16124,7 @@
       },
       {
         "title": "バック事後",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -15865,7 +16161,7 @@
       },
       {
         "title": "女の子座り事後",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -15902,7 +16198,7 @@
       },
       {
         "title": "女の子座り事後(後ろ)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -15939,7 +16235,7 @@
       },
       {
         "title": "女の子座り事後(ハグ)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -15976,7 +16272,7 @@
       },
       {
         "title": "仰向け事後",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -16013,7 +16309,7 @@
       },
       {
         "title": "仰向け事後(ハグ)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -16050,7 +16346,7 @@
       },
       {
         "title": "仰向け事後(M字)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -16087,7 +16383,7 @@
       },
       {
         "title": "仰向け事後(顔隠し)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
@@ -16124,7 +16420,7 @@
       },
       {
         "title": "仰向け事後(顔隠し/腕)",
-        "group": "lily",
+        "group": "事後",
         "base": {
           "motionFlg": "0",
           "base": "",
