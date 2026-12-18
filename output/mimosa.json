@@ -3857,12 +3857,49 @@
           "base": "",
           "composition": "前上",
           "focus": "顔",
+          "pov": "1",
+          "play": "1 girl,straddling paizuri",
+          "girlLooking": "7",
+          "girlAction": "lying on back on the ${変数仰向け},rising arm",
+          "male": "下半身",
+          "male_action": "grabbing breast",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "2",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "泣き顔",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "15",
+        "seed_id": ""
+      },
+      {
+        "title": "またがった状態でのパイズリ(横)",
+        "group": "またがり",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "from side,side view,side shot",
+          "focus": "顔",
           "pov": "",
           "play": "1 girl,straddling paizuri",
           "girlLooking": "7",
           "girlAction": "lying on back on the ${変数仰向け},rising arm",
           "male": "下半身",
-          "male_action": "pov crotch,pov,grabbing breast",
+          "male_action": "grabbing breast",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
           "bgFlg": "2",
@@ -3894,12 +3931,49 @@
           "base": "",
           "composition": "前上",
           "focus": "顔",
+          "pov": "1",
+          "play": "1 girl,straddling paizuri",
+          "girlLooking": "5,7",
+          "girlAction": "lying on back on the ${変数仰向け},rising arm",
+          "male": "下半身",
+          "male_action": "cum shot,grabbing breast",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "2",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "facial,bukkake,blush,heavy breath, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "泣き顔",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "15",
+        "seed_id": ""
+      },
+      {
+        "title": "またがった状態でのパイズリ(顔射)(横)",
+        "group": "またがり",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "from side,side view,side shot",
+          "focus": "顔",
           "pov": "",
           "play": "1 girl,straddling paizuri",
           "girlLooking": "5,7",
           "girlAction": "lying on back on the ${変数仰向け},rising arm",
           "male": "下半身",
-          "male_action": "pov crotch,pov,cum shot,grabbing breast",
+          "male_action": "cum shot,grabbing breast",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
           "bgFlg": "2",
@@ -16548,7 +16622,7 @@
         "base": {
           "motionFlg": "0",
           "base": "",
-          "composition": "真上",
+          "composition": "横中斜",
           "focus": "胸",
           "pov": "",
           "play": "1girl",
@@ -16613,7 +16687,7 @@
         },
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "119",
+        "clothesFlg": "55",
         "seed_id": ""
       },
       {
@@ -16660,7 +16734,7 @@
           "motionFlg": "0",
           "base": "",
           "composition": "真上",
-          "focus": "胸",
+          "focus": "",
           "pov": "",
           "play": "1girl",
           "girlLooking": "",
@@ -16823,7 +16897,7 @@
           "girlCount": ""
         },
         "charaVariable": {
-          "girlAction": "tears,screaming",
+          "girlAction": "tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -16860,7 +16934,7 @@
           "girlCount": ""
         },
         "charaVariable": {
-          "girlAction": "tears,screaming",
+          "girlAction": "tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -16897,7 +16971,7 @@
           "girlCount": ""
         },
         "charaVariable": {
-          "girlAction": "tears,screaming",
+          "girlAction": "tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -16934,7 +17008,7 @@
           "girlCount": ""
         },
         "charaVariable": {
-          "girlAction": "tears,screaming",
+          "girlAction": "tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -17034,7 +17108,7 @@
           "pov": "",
           "play": "1 girl,cunnilingus from front",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,one leg up",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},one leg up",
           "male": "全身",
           "male_action": "holding girl's leg",
           "r18": "nsfw,mosaic censoring,",
@@ -17045,7 +17119,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17071,7 +17145,7 @@
           "pov": "",
           "play": "1 girl,cunnilingus from front",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,m legs",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},m legs",
           "male": "全身",
           "male_action": "holding girl's leg",
           "r18": "nsfw,mosaic censoring,",
@@ -17082,7 +17156,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17108,7 +17182,7 @@
           "pov": "",
           "play": "1 girl,cunnilingus from front",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,piledriver",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},piledriver",
           "male": "全身",
           "male_action": "holding girl's leg",
           "r18": "nsfw,mosaic censoring,",
@@ -17119,7 +17193,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17145,7 +17219,7 @@
           "pov": "",
           "play": "1 girl",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,one leg up",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},one leg up",
           "male": "腕",
           "male_action": "spread pussy",
           "r18": "nsfw,mosaic censoring,",
@@ -17156,7 +17230,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17182,7 +17256,7 @@
           "pov": "",
           "play": "1 girl",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,m legs",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},m legs",
           "male": "腕",
           "male_action": "spread pussy",
           "r18": "nsfw,mosaic censoring,",
@@ -17193,7 +17267,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17219,7 +17293,7 @@
           "pov": "",
           "play": "1 girl",
           "girlLooking": "100",
-          "girlAction": "sleeping,lying on back on the ${変数仰向け},covering own mouth,piledriver",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},piledriver",
           "male": "腕",
           "male_action": "spread pussy",
           "r18": "nsfw,mosaic censoring,",
@@ -17230,7 +17304,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath,tears, embarrassed",
+          "girlAction": "blush,heavy breath,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17253,12 +17327,12 @@
           "base": "",
           "composition": "前上",
           "focus": "顔",
-          "pov": "",
+          "pov": "1",
           "play": "1 girl,straddling paizuri",
           "girlLooking": "7",
           "girlAction": "sleeping,lying on back on the ${変数仰向け},rising arm",
           "male": "下半身",
-          "male_action": "pov crotch,pov,grabbing breast",
+          "male_action": "grabbing breast",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
           "bgFlg": "2",
@@ -17267,7 +17341,44 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "泣き顔",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "15",
+        "seed_id": ""
+      },
+      {
+        "title": "またがった状態でのパイズリ(横)",
+        "group": "またがり",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "from side,side view,side shot",
+          "focus": "顔",
+          "pov": "",
+          "play": "1 girl,straddling paizuri",
+          "girlLooking": "7",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},rising arm",
+          "male": "下半身",
+          "male_action": "grabbing breast",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "2",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "泣き顔",
@@ -17290,12 +17401,12 @@
           "base": "",
           "composition": "前上",
           "focus": "顔",
-          "pov": "",
+          "pov": "1",
           "play": "1 girl,straddling paizuri",
           "girlLooking": "5,7",
           "girlAction": "sleeping,lying on back on the ${変数仰向け},rising arm",
           "male": "下半身",
-          "male_action": "pov crotch,pov,cum shot,grabbing breast",
+          "male_action": "cum shot,grabbing breast",
           "r18": "nsfw,mosaic censoring,",
           "situationOption": "",
           "bgFlg": "2",
@@ -17304,7 +17415,44 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "facial,bukkake,blush,heavy breath, embarrassed,tears",
+          "girlAction": "facial,bukkake,blush,heavy breath, tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "泣き顔",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "1",
+        "clothesFlg": "15",
+        "seed_id": ""
+      },
+      {
+        "title": "またがった状態でのパイズリ(顔射)(横)",
+        "group": "またがり",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "from side,side view,side shot",
+          "focus": "顔",
+          "pov": "",
+          "play": "1 girl,straddling paizuri",
+          "girlLooking": "5,7",
+          "girlAction": "sleeping,lying on back on the ${変数仰向け},rising arm",
+          "male": "下半身",
+          "male_action": "cum shot,grabbing breast",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "2",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "facial,bukkake,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "泣き顔",
@@ -17341,7 +17489,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "泣き顔",
@@ -17378,7 +17526,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "facial,bukkake,blush,heavy breath, embarrassed,tears",
+          "girlAction": "facial,bukkake,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "泣き顔",
@@ -17415,7 +17563,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "facial,bukkake,blush,heavy breath, embarrassed,tears",
+          "girlAction": "facial,bukkake,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "泣き顔",
@@ -17452,7 +17600,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17489,7 +17637,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17526,7 +17674,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17563,7 +17711,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17600,7 +17748,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17637,7 +17785,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears,surprised",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17674,7 +17822,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17711,7 +17859,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "heavy bleath,sweat,resisting,defensive posture, embarrassed,shamed,tears",
+          "girlAction": "heavy bleath,sweat,resisting,defensive posture, shamed,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17748,7 +17896,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17785,7 +17933,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17822,7 +17970,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17859,7 +18007,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17896,7 +18044,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17933,7 +18081,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -17970,7 +18118,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18007,7 +18155,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18044,7 +18192,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18081,7 +18229,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18118,7 +18266,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18155,7 +18303,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18192,7 +18340,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18229,7 +18377,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18266,7 +18414,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18303,7 +18451,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(泣き)",
@@ -18340,7 +18488,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(泣き)",
@@ -18377,7 +18525,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(泣き)",
@@ -18414,7 +18562,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(泣き)",
@@ -18451,7 +18599,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "squinting,blush,heavy breath,screaming, tears",
+          "girlAction": "squinting,blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(泣き)",
@@ -18488,7 +18636,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -18525,7 +18673,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,brests press by arms from the side,both arms is being pulled straight down,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "brests press by arms from the side,both arms is being pulled straight down,forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18562,7 +18710,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18599,7 +18747,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18636,7 +18784,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18673,7 +18821,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18710,7 +18858,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18747,7 +18895,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming, tears",
+          "girlAction": "tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18784,7 +18932,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated,covering own mouth, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated,covering own mouth, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18821,7 +18969,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,forsed orgasm,penetrated,covering own mouth, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated,covering own mouth, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18858,7 +19006,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "Throw up one's hands, embarrassed,tears",
+          "girlAction": "Throw up one's hands, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "頬の赤み",
@@ -18895,7 +19043,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "Throw up one's hands, embarrassed,tears",
+          "girlAction": "Throw up one's hands, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18932,7 +19080,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -18969,7 +19117,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19006,7 +19154,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19043,7 +19191,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "forsed orgasm,penetrated,screaming, embarrassed,tears",
+          "girlAction": "forsed orgasm,penetrated, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19080,7 +19228,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19117,7 +19265,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19154,7 +19302,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, covering own mouth, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, covering own mouth, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19191,7 +19339,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "leg up,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "leg up,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19228,7 +19376,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, covering own mouth, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, covering own mouth, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19265,7 +19413,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "leg up,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "leg up,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19302,7 +19450,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19339,7 +19487,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け},screaming, embarrassed,tears",
+          "girlAction": "struggle,legs together,arms in front of chest,grabbing ${変数仰向け}, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19376,7 +19524,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19413,7 +19561,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19450,7 +19598,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19487,7 +19635,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19524,7 +19672,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19561,7 +19709,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19598,7 +19746,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "screaming,breast sway,heavy breath,ohogao, embarrassed,tears",
+          "girlAction": "breast sway,heavy breath,ohogao, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19635,7 +19783,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19672,7 +19820,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19709,7 +19857,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19746,7 +19894,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19783,7 +19931,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19820,7 +19968,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19857,7 +20005,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19894,7 +20042,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19931,7 +20079,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -19968,7 +20116,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20005,7 +20153,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20042,7 +20190,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20079,7 +20227,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20116,7 +20264,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20153,7 +20301,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20190,7 +20338,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20227,7 +20375,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20264,7 +20412,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20301,7 +20449,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath,screaming, embarrassed,tears",
+          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(怯え)",
@@ -20338,7 +20486,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath,screaming, embarrassed,tears",
+          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(怯え)",
@@ -20375,7 +20523,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath,screaming, embarrassed,tears",
+          "girlAction": "dripping semen,forsed orgasm,squirting,penetrated,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(怯え)",
@@ -20412,7 +20560,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無理矢理(怯え)",
@@ -20449,7 +20597,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "crying,terror,sad,tear,embarrassed,shamed,heavy breath,screaming",
+          "girlAction": "crying,terror,sad,tear,shamed,heavy breath",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20486,7 +20634,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction": "blush,heavy breath, tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20523,7 +20671,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20560,7 +20708,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20597,7 +20745,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20634,7 +20782,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20671,7 +20819,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20708,7 +20856,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20745,7 +20893,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20782,7 +20930,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -20819,7 +20967,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "blush,heavy breath, tired,embarrassed,tears",
+          "girlAction": "blush,heavy breath, tired,tears",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "無し",
@@ -25032,7 +25180,7 @@
     },
     "male": "全裸男性",
     "quality": "masterpiece,very aesthetic,no text,simple background",
-    "style": "game cg,anime coloring,soft lighting,thin lines,pastel color,glossy skin",
+    "style": "game cg,anime coloring,dark, no lighting,thin lines,pastel color",
     "bgBase": "indoor,no interior,bedroom,simple back ground,white back ground",
     "bgWall": "white wall,flat wall",
     "bgGround": "white sheets",
