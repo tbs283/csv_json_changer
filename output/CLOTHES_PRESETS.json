@@ -38,6 +38,19 @@
     "clothesBottomStatus": "1",
     "characterOnly": ""
   },
+  "振袖": {
+    "girlBaseClothes": "vivid red furisode, yellow fukuro obi, ornate, gold leaf accents, floral pattern, formal traditional attire",
+    "girlHead": "no hair accessories",
+    "girlOuter": "",
+    "girlTop": "",
+    "girlBottom": "",
+    "girlUnder": "",
+    "panties": "",
+    "bra": "",
+    "clothesTopStatus": "",
+    "clothesBottomStatus": "",
+    "characterOnly": ""
+  },
   "サンタコス(普乳)": {
     "girlBaseClothes": "santa costume with white edge",
     "girlHead": "santa cap",
