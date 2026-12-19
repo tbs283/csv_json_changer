@@ -5491,8 +5491,8 @@
         "tag": [
             "アイドルマスター シンデレラガールズ"
         ],
-        "defaultClothes": "",
-        "defaultHairStyle": "",
+        "defaultClothes": "アイドルマスター シンデレラガールズ/島村卯月",
+        "defaultHairStyle": "アイドルマスター シンデレラガールズ/島村卯月",
         "title": ""
     },
     "アイドルマスター シンデレラガールズ/渋谷凛": {
@@ -5500,7 +5500,7 @@
         "tag": [
             "アイドルマスター シンデレラガールズ"
         ],
-        "defaultClothes": "",
+        "defaultClothes": "アイドルマスター シンデレラガールズ/渋谷凛",
         "defaultHairStyle": "",
         "title": ""
     },

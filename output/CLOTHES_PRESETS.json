@@ -2183,6 +2183,32 @@
     "clothesBottomStatus": "0",
     "characterOnly": "\"学マス/亜紗里\""
   },
+  "アイドルマスター シンデレラガールズ/島村卯月": {
+    "girlBaseClothes": "school uniform",
+    "girlHead": "sidetail",
+    "girlOuter": "brown blazer,light green vest",
+    "girlTop": "white shirt,pink ribbnon tie",
+    "girlBottom": "red checked skirt",
+    "girlUnder": "white socks",
+    "panties": "white panties",
+    "bra": "white bra",
+    "clothesTopStatus": "0",
+    "clothesBottomStatus": "0",
+    "characterOnly": "\"アイドルマスター シンデレラガールズ/島村卯月\""
+  },
+  "アイドルマスター シンデレラガールズ/渋谷凛": {
+    "girlBaseClothes": "",
+    "girlHead": "",
+    "girlOuter": "black cardigan",
+    "girlTop": "green tie,white shirt",
+    "girlBottom": "black skirt",
+    "girlUnder": "black socks",
+    "panties": "white panties",
+    "bra": "white bra",
+    "clothesTopStatus": "0",
+    "clothesBottomStatus": "0",
+    "characterOnly": "\"アイドルマスター シンデレラガールズ/渋谷凛\""
+  },
   "ダンツフレーム勝負服": {
     "girlBaseClothes": "",
     "girlHead": "",
