@@ -47,8 +47,8 @@
     "girlUnder": "",
     "panties": "",
     "bra": "",
-    "clothesTopStatus": "",
-    "clothesBottomStatus": "",
+    "clothesTopStatus": "8",
+    "clothesBottomStatus": "2",
     "characterOnly": ""
   },
   "サンタコス(普乳)": {
@@ -3117,6 +3117,19 @@
     "bra": "white bra",
     "clothesTopStatus": "4",
     "clothesBottomStatus": "0",
+    "characterOnly": "\"SAO/アスナ\""
+  },
+  "SAO/アスナ水着": {
+    "girlBaseClothes": "red and white bordered bikini,red string bikini,micro bikini",
+    "girlHead": "",
+    "girlOuter": "",
+    "girlTop": "",
+    "girlBottom": "",
+    "girlUnder": "",
+    "panties": "",
+    "bra": "",
+    "clothesTopStatus": "1",
+    "clothesBottomStatus": "1",
     "characterOnly": "\"SAO/アスナ\""
   },
   "SAO/アスナ(ALO)": {
