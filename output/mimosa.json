@@ -187,6 +187,43 @@
         "seed_id": ""
       },
       {
+        "title": "睨み(M字隠し)",
+        "group": "ソロ",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "真上斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl",
+          "girlLooking": "",
+          "girlAction": "looking at viewer, facing viewer, lying on back on the ${変数痴漢座}, m legs,on the ${変数痴漢座},spread legs,covering own pussy",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "2",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "embarrassed",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "23",
+        "seed_id": ""
+      },
+      {
         "title": "睨み(猫ポーズ)",
         "group": "ソロ",
         "base": {
@@ -6625,6 +6662,43 @@
         "seed_id": ""
       },
       {
+        "title": "腕で支えての正常位(叫び)",
+        "group": "腕で支えての正常位",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "横上",
+          "focus": "",
+          "pov": "1",
+          "play": "1 girl",
+          "girlLooking": "",
+          "girlAction": "looking another,sitting on the floor,m legs,leaning back,arm support",
+          "male": "上半身",
+          "male_action": "kneeling,penetration",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath,screaming, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
         "title": "腕で支えての正常位(挿入)",
         "group": "腕で支えての正常位",
         "base": {
@@ -6710,6 +6784,43 @@
           "play": "1 girl",
           "girlLooking": "",
           "girlAction": "looking another,sitting on the floor,m legs,leaning back,arm support",
+          "male": "上半身",
+          "male_action": "kneeling,penetration,grabbing thighs",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "blush,heavy breath, embarrassed,tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "skirt lift",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "3",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
+        "title": "腕で支えての正常位(絶頂)",
+        "group": "腕で支えての正常位",
+        "base": {
+          "motionFlg": "1",
+          "base": "",
+          "composition": "横上",
+          "focus": "",
+          "pov": "1",
+          "play": "1 girl",
+          "girlLooking": "",
+          "girlAction": "crenching teeths,facing up,arching upper body,sitting on the floor,m legs,leaning back,arm support",
           "male": "上半身",
           "male_action": "kneeling,penetration,grabbing thighs",
           "r18": "nsfw,mosaic censoring,",
