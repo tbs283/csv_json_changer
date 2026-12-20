@@ -3730,6 +3730,32 @@
     "clothesBottomStatus": "1",
     "characterOnly": "\"その着せ替え人形は恋をする/喜多川海夢\""
   },
+  "ブラックロベリア": {
+    "girlBaseClothes": "black lobelia (cosplay)",
+    "girlHead": "white long hair",
+    "girlOuter": "black jacket",
+    "girlTop": "gray tops",
+    "girlBottom": "gray over skirt,black high-cut leotard,black long boots",
+    "girlUnder": "",
+    "panties": "",
+    "bra": "",
+    "clothesTopStatus": "7",
+    "clothesBottomStatus": "1",
+    "characterOnly": "\"その着せ替え人形は恋をする/喜多川海夢\""
+  },
+  "黒江雫": {
+    "girlBaseClothes": "kuroe shizuku,black maid dress",
+    "girlHead": "head dress,black hair",
+    "girlOuter": "",
+    "girlTop": "black coller",
+    "girlBottom": "black thigh high socks,word on the thigh",
+    "girlUnder": "",
+    "panties": "",
+    "bra": "",
+    "clothesTopStatus": "7",
+    "clothesBottomStatus": "0",
+    "characterOnly": ""
+  },
   "ロシデレ/マーシャ": {
     "girlBaseClothes": "",
     "girlHead": "",
