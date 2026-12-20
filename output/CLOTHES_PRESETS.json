@@ -495,13 +495,13 @@
   },
   "和風巫女": {
     "girlBaseClothes": "miko, shrine maiden",
-    "girlHead": "hair ribbon, red hair ribbon",
+    "girlHead": "",
     "girlOuter": "white haori, wide sleeves",
-    "girlTop": "white kimono top, white haori",
+    "girlTop": "white kimono top",
     "girlBottom": "red hakama, red hakama skirt",
     "girlUnder": "tabi, white tabi socks",
-    "panties": "white panties",
-    "bra": "white bra",
+    "panties": "",
+    "bra": "",
     "clothesTopStatus": "8",
     "clothesBottomStatus": "10",
     "characterOnly": ""
