@@ -494,7 +494,7 @@
     "characterOnly": ""
   },
   "和風巫女": {
-    "girlBaseClothes": "miko, shrine maiden",
+    "girlBaseClothes": "miko, red and white shrine maiden",
     "girlHead": "",
     "girlOuter": "white haori, wide sleeves",
     "girlTop": "white kimono top",
@@ -507,7 +507,7 @@
     "characterOnly": ""
   },
   "和風巫女(袴なし)": {
-    "girlBaseClothes": "miko, shrine maiden,lower body nude",
+    "girlBaseClothes": "miko, red and white shrine maiden,lower body nude",
     "girlHead": "",
     "girlOuter": "white haori, wide sleeves",
     "girlTop": "white kimono top",
