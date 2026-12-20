@@ -5585,6 +5585,33 @@
         "defaultHairStyle": "",
         "title": ""
     },
+    "ガールズ&パンツァー/西住しほ": {
+        "prompt": "nishizumi shiho, girls und panzer, ",
+        "tag": [
+            "ガールズ&パンツァー"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "ガールズ&パンツァー/ダージリン": {
+        "prompt": "darjeeling (girls und panzer), girls und panzer,",
+        "tag": [
+            "ガールズ&パンツァー"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
+    "ガールズ&パンツァー/島田 愛里寿": {
+        "prompt": "shimada arisu, girls und panzer,",
+        "tag": [
+            "ガールズ&パンツァー"
+        ],
+        "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": ""
+    },
     "/": {
         "prompt": "",
         "tag": [
