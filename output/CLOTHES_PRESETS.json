@@ -65,9 +65,9 @@
     "characterOnly": ""
   },
   "振袖(紺)": {
-    "girlBaseClothes": "dark navy furisode, silver fukuro obi, ornate, white leaf accents, floral pattern, formal traditional attire",
+    "girlBaseClothes": "light blue furisode, silver fukuro obi, gorgeous kimono,ornate, white leaf accents, floral pattern, formal traditional attire",
     "girlHead": "no hair accessories",
-    "girlOuter": "",
+    "girlOuter": "white fur shawl",
     "girlTop": "",
     "girlBottom": "",
     "girlUnder": "",
@@ -78,7 +78,7 @@
     "characterOnly": ""
   },
   "振袖(紺帯なし)": {
-    "girlBaseClothes": "dark navy furisode, ornate, white leaf accents, floral pattern, formal traditional attire,nude,open kimono",
+    "girlBaseClothes": "light blue furisode, gorgeous kimono,ornate, white leaf accents, floral pattern, formal traditional attire",
     "girlHead": "no hair accessories",
     "girlOuter": "",
     "girlTop": "",
