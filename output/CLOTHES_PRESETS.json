@@ -3732,7 +3732,7 @@
   },
   "ブラックロベリア": {
     "girlBaseClothes": "black lobelia (cosplay)",
-    "girlHead": "white long hair",
+    "girlHead": "white long hair,black cap",
     "girlOuter": "black jacket",
     "girlTop": "gray tops",
     "girlBottom": "gray over skirt,black high-cut leotard,black long boots",
@@ -3748,7 +3748,7 @@
     "girlHead": "head dress,black hair",
     "girlOuter": "",
     "girlTop": "black coller",
-    "girlBottom": "black thigh high socks,word on the thigh",
+    "girlBottom": "black thigh high socks,tally on the thigh",
     "girlUnder": "",
     "panties": "",
     "bra": "",
