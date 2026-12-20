@@ -506,6 +506,19 @@
     "clothesBottomStatus": "10",
     "characterOnly": ""
   },
+  "和風巫女(袴なし)": {
+    "girlBaseClothes": "miko, shrine maiden",
+    "girlHead": "",
+    "girlOuter": "white haori, wide sleeves",
+    "girlTop": "white kimono top",
+    "girlBottom": "",
+    "girlUnder": "tabi, white tabi socks",
+    "panties": "",
+    "bra": "",
+    "clothesTopStatus": "8",
+    "clothesBottomStatus": "2",
+    "characterOnly": ""
+  },
   "体操服(青)": {
     "girlBaseClothes": "",
     "girlHead": "",
