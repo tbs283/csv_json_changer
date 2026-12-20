@@ -3258,6 +3258,43 @@
         "seed_id": ""
       },
       {
+        "title": "フェラ事後(口を拭う)",
+        "group": "フェラ(座)",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "前下斜",
+          "focus": "",
+          "pov": "",
+          "play": "1 girl,after fellatio,dripped semen from mouth",
+          "girlLooking": "",
+          "girlAction": "facing viewer, wariza on the ${変数痴漢座},closing mouth,wiping mouth with own sleeve",
+          "male": "",
+          "male_action": "",
+          "r18": "nsfw,mosaic censoring,",
+          "situationOption": "",
+          "bgFlg": "3",
+          "depthFlg": "1",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "tired,blush,heavy bleath, tears",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "opend clothes,pull up bra",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "63",
+        "seed_id": ""
+      },
+      {
         "title": "パイズリ",
         "group": "パイズリ(座)",
         "base": {
@@ -3597,7 +3634,7 @@
           "motionFlg": "0",
           "base": "",
           "composition": "前中斜",
-          "focus": "",
+          "focus": "顔",
           "pov": "1",
           "play": "1 girl,handjob,cumshot",
           "girlLooking": "100",
@@ -3624,7 +3661,7 @@
         },
         "上下フラグ": "",
         "キャラヘッダフラグ": "2",
-        "clothesFlg": "63",
+        "clothesFlg": "15",
         "seed_id": ""
       },
       {
