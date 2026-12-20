@@ -47,5 +47,12 @@
     "上半身": "man with white gym shirt",
     "下半身": "man with white gym shirt and gym black pants,man's lower body",
     "腕": "man with white gym shirt, man's hands"
+  },
+  "着物": {
+    "全身": "man with black kimono, bald head,faceless man,simple man",
+    "胴体": "man with black kimono,cropped man's head out of frame",
+    "上半身": "man with black kimono",
+    "下半身": "man with black kimono,man's lower body",
+    "腕": "man with black kimono, man's hands"
   }
 }
