@@ -40,5 +40,12 @@
     "上半身": "santa claus,man with red tops, fat man",
     "下半身": "santa claus,man with red pants, fat man,man's lower body",
     "腕": "santa claus,man with red tops, fat man, man's hands"
+  },
+  "体操服": {
+    "全身": "man with white gym shirt and black gym pants, black hair,faceless man,simple man",
+    "胴体": "man with white gym shirt and black gym pants,cropped man's head out of frame",
+    "上半身": "man with white gym shirt",
+    "下半身": "man with white gym shirt and gym black pants,man's lower body",
+    "腕": "man with white gym shirt, man's hands"
   }
 }
