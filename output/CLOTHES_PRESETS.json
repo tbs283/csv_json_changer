@@ -155,6 +155,19 @@
     "clothesBottomStatus": "2",
     "characterOnly": ""
   },
+  "黒タイツ": {
+    "girlBaseClothes": "completely nude",
+    "girlHead": "",
+    "girlOuter": "",
+    "girlTop": "",
+    "girlBottom": "black tights",
+    "girlUnder": "",
+    "panties": "white panties",
+    "bra": "",
+    "clothesTopStatus": "2",
+    "clothesBottomStatus": "3",
+    "characterOnly": ""
+  },
   "下着赤": {
     "girlBaseClothes": "nude",
     "girlHead": "",
