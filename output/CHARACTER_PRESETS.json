@@ -2351,7 +2351,7 @@
             "ぼざろ",
             "ボッチザロック"
         ],
-        "defaultClothes": "",
+        "defaultClothes": "ぼざろ/ぼっちちゃん",
         "defaultHairStyle": "",
         "title": "bocchi the rock!"
     },
@@ -2361,7 +2361,7 @@
             "ぼざろ",
             "ボッチザロック"
         ],
-        "defaultClothes": "",
+        "defaultClothes": "ぼざろ/喜多ちゃん",
         "defaultHairStyle": "",
         "title": "bocchi the rock!"
     },
@@ -2371,7 +2371,7 @@
             "ぼざろ",
             "ボッチザロック"
         ],
-        "defaultClothes": "虹香制服",
+        "defaultClothes": "ぼざろ/虹香ちゃん",
         "defaultHairStyle": "",
         "title": "bocchi the rock!"
     },
@@ -2382,6 +2382,16 @@
             "ボッチザロック"
         ],
         "defaultClothes": "",
+        "defaultHairStyle": "",
+        "title": "bocchi the rock!"
+    },
+    "ぼざろ/後藤美智代": {
+        "prompt": "gotoh michiyo, bocchi the rock!,",
+        "tag": [
+            "ぼざろ",
+            "ボッチザロック"
+        ],
+        "defaultClothes": "ぼざろ/後藤美智代",
         "defaultHairStyle": "",
         "title": "bocchi the rock!"
     },
