@@ -60,7 +60,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "embarrassed",
+          "girlAction": "embarrassed,shamed",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "",
@@ -97,7 +97,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "embarrassed",
+          "girlAction": "embarrassed,shamed",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "",
@@ -134,7 +134,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "embarrassed",
+          "girlAction": "embarrassed,shamed",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "",
@@ -171,7 +171,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "embarrassed",
+          "girlAction": "embarrassed,shamed",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "",
@@ -208,7 +208,7 @@
           "girlCount": "1"
         },
         "charaVariable": {
-          "girlAction": "embarrassed",
+          "girlAction": "embarrassed,shamed",
           "girlAction_c2": "",
           "girlAction_c3": "",
           "girlExpression": "",
@@ -26832,6 +26832,54 @@
     "bgWall": "",
     "bgGround": "",
     "bgFloor": "",
+    "basePrompt": ""
+  },
+  "教室": {
+    "items": [
+    ],
+    "variable": {
+      "変数座位": "desk",
+      "変数痴漢座": "desk",
+      "変数仰向け": "desk",
+      "変数寝バック": "desk",
+      "変数バック": "desk",
+      "変数壁手つき": "wall",
+      "ソロ": "",
+      "痴漢": "",
+      "キス": "",
+      "クンニ": "",
+      "くぱぁ": "",
+      "フェラ(座)": "",
+      "パイズリ(座)": "",
+      "ご奉仕": "",
+      "69": "",
+      "またがり": "",
+      "フェラ(寝)": "",
+      "フェラ(その他)": "",
+      "立ちバック": "",
+      "立位": "",
+      "尻上げバック": "",
+      "腕つかみバック": "",
+      "バック": "",
+      "寝バック": "",
+      "腕で支えての正常位": "",
+      "正常位": "",
+      "種付けプレス": "",
+      "側位": "",
+      "騎乗位": "",
+      "背面騎乗位": "",
+      "対面座位": "",
+      "背面座位": "",
+      "背面駅弁": "",
+      "事後": ""
+    },
+    "male": "全裸男性",
+    "quality": "masterpiece,very aesthetic,no text,simple background",
+    "style": "game cg,anime coloring,soft lighting,thin lines,pastel color,glossy skin",
+    "bgBase": "indoor,evening,few interior,classroom,simple back ground,woody background",
+    "bgWall": "window, white wall,flat wall,desk,blackboard",
+    "bgGround": "white sheets",
+    "bgFloor": "wooden floor",
     "basePrompt": ""
   }
 }
