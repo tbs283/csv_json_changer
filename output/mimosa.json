@@ -2,6 +2,117 @@
   "Base": {
     "items": [
       {
+        "title": "サンプル(正面)",
+        "group": "ソロ",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "straight-on,full body",
+          "focus": "",
+          "pov": "",
+          "play": "expressionless,standing",
+          "girlLooking": "",
+          "girlAction": "t-pose",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "128",
+        "seed_id": ""
+      },
+      {
+        "title": "サンプル()",
+        "group": "ソロ",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "from side,side view,side shot,full body",
+          "focus": "",
+          "pov": "",
+          "play": "expressionless,standing",
+          "girlLooking": "",
+          "girlAction": "t-pose",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "128",
+        "seed_id": ""
+      },
+      {
+        "title": "サンプル(背面)",
+        "group": "ソロ",
+        "base": {
+          "motionFlg": "0",
+          "base": "",
+          "composition": "from behind,back shot,full body",
+          "focus": "",
+          "pov": "",
+          "play": "expressionless,standing",
+          "girlLooking": "",
+          "girlAction": "t-pose",
+          "male": "",
+          "male_action": "",
+          "r18": "",
+          "situationOption": "",
+          "bgFlg": "1",
+          "depthFlg": "",
+          "male_c": "",
+          "girlCount": "1"
+        },
+        "charaVariable": {
+          "girlAction": "",
+          "girlAction_c2": "",
+          "girlAction_c3": "",
+          "girlExpression": "",
+          "clothesTopStatus": "",
+          "clothesBottomStatus": "",
+          "girlTop": "",
+          "girlBottom": "",
+          "girlUnder": ""
+        },
+        "上下フラグ": "",
+        "キャラヘッダフラグ": "2",
+        "clothesFlg": "128",
+        "seed_id": ""
+      },
+      {
         "title": "睨み",
         "group": "ソロ",
         "base": {
